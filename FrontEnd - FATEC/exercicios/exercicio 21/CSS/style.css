@@ -1,0 +1,62 @@
+header{
+    background-color: #2B3035;
+    height: 70vh;
+}
+
+header h1{
+    color: white;
+    font-size: 30px;
+}
+
+header h2{
+    color: white;
+    font-size: 100px;
+    margin-top: -44px;
+}
+
+#alinhamento-header-1{
+
+    padding-top:4.5rem ;
+}
+
+#alinhamento-header-2{
+    padding-top: 12rem;
+}
+
+/* MAiN */
+
+#section-2{
+
+    background-color: darkgray;
+}
+
+#section-2 a{
+    margin-left: 8.5rem;
+}
+
+#section-2-p{
+    justify-content: left;
+}
+
+#div-white{
+    background-color: white;
+    
+}
+
+#h1-section-3{
+    margin-left: 24.8rem;
+}
+
+footer{
+    background-color: #2B3035;
+    height: 19vh;
+}
+
+footer h1{
+    margin-left: 60rem;
+}
+
+footer p{
+    margin-top: -5px;
+    margin-left: 65rem;
+}

@@ -1,0 +1,58 @@
+/* NAV */
+
+nav{
+    background-color: #8D7B68;
+    display: flex;
+    height: 7vh;
+    color: white;
+}
+
+
+ul{
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    text-align: center;
+
+}
+
+/* Header */
+
+header{
+    background-image: url(https://picsum.photos/1200/400);
+    height: 60vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#h1-header{
+    padding-top: 11rem;
+    color: #8D7B68;
+    text-shadow: 2px 2px 3px #C8B6A6;
+    font-weight: 500;
+}
+
+
+/* MAIN */
+
+main{
+    text-align: justify;
+}
+
+/* FOOTER */
+
+footer{
+    height: 7vh;
+    color: white;
+    background-color: #8D7B68;
+}
+
+
+#p-footer{
+    padding-top: 15px;
+}
+
+i{
+    margin-right: 25px;
+}

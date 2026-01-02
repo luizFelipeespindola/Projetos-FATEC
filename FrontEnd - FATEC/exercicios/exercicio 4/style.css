@@ -1,0 +1,7 @@
+img{
+    filter: drop-shadow(5px 5px 5px black);
+}
+
+p{
+    text-align: justify;
+}

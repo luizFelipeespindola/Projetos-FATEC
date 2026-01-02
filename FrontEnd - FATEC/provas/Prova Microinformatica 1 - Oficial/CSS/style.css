@@ -1,0 +1,59 @@
+header{
+    background-image: url(https://picsum.photos/1200/600);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 74vh;
+}
+
+
+header h1{
+    font-size: 4rem;
+    text-shadow: 1px 1px 1px white;
+}
+
+header p{
+    text-shadow: 1px 1px 1px white;
+}
+
+/*  */
+
+
+#div-section-1{
+    margin-left:7rem;
+    padding-top: 11rem;
+}
+
+main p{
+
+    text-align: justify;
+    
+}
+
+
+/*  */
+
+#section-bg-black{
+    background-color: rgb(43, 42, 42);
+    color: white;
+    
+}
+
+footer{
+    background-color: rgb(43, 42, 42);
+    color: white;
+    height: 17.6vh;
+}
+
+footer p{
+    
+    padding-top: 30px;
+
+}
+
+#footer-p-2{
+
+padding-left: 10rem;
+padding-top: 30px;
+
+}
+    

@@ -1,0 +1,35 @@
+#card-sec{
+    padding-top: 33px;
+}
+
+
+
+
+
+#h1-section-2{
+   
+    font-size: 3.8rem;
+    text-decoration: italic;
+    font-weight: bold;
+    font-style: oblique;
+    font-variant: small-caps;
+
+}
+
+#p-data{
+    margin-top: -15px;
+}
+
+
+footer{
+    background-color: #212529;
+    height: 13vh;
+    color: white;
+    padding-top: 40px;
+}
+
+
+
+#p-end{
+    padding-left: 35rem;
+}

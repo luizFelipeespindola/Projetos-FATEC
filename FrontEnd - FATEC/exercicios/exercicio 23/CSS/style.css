@@ -1,0 +1,39 @@
+#praia{
+    background-image: url(..//IMG/praia2.webp);
+    background-repeat: no-repeat;
+    height: 40rem;
+    width: 100%;
+    
+}
+
+#praia2{
+
+    padding: 14rem;
+  
+}
+    
+
+
+button{
+    background-color: rgb(173, 7, 173);
+    color: white;
+    border: solid rgb(173, 7, 173);
+
+}
+
+#h2gray{
+    color: rgb(163, 162, 162);
+    font-weight: 100;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+#footer01{
+    height: 100%;
+    background-color: #2B3035;
+    color: white;
+    
+}

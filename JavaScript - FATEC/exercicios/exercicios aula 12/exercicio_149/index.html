@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 149</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Exercício 149</h1>
+    <p>
+    (3pt) Crie um algoritmo que leia uma palavra com no mínimo 3 caracteres e determine: <br>
+    - Se começa com vogal <br>
+    - Se termina com vogal <br> <br>
+    (3pt) Armazene em um array de objetos: <br>
+    - Palavra informada <br>
+    - Resultado (começa com vogal? termina com vogal?) <br> <br>
+    (3pt) Exibição em CARD, com cores: <br>
+    - Começa e termina com vogal → Verde <br>
+    - Somente começa com vogal → Azul <br>
+    - Somente termina com vogal → Amarelo <br>
+    - Nenhuma das duas → Vermelho <br>
+    </p>
+    <hr>
+
+    <label for="texto">Digite um texto:</label>
+        <input type="text" id="texto">
+
+        <button onclick="enviar()">
+            Enviar
+        </button>
+
+        <hr>
+
+        <div class="row gap-3" id="resultado">
+
+            <div class="alert alert-danger col-2">
+                Palavra: <br>
+                Resultado: (se começa com vogal ou termina)
+            </div>
+
+        </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
